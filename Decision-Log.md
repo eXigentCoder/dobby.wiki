@@ -1,13 +1,11 @@
-# Decision Log
-
-## Language Flavour
+# Language Flavour
 
 The considered options were
 * ES6
 * TypeScript
 * ClojureScript
 
-## Testing Library
+# Testing Library
 
 The considered options were
 * Jest
