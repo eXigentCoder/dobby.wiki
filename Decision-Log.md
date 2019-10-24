@@ -11,6 +11,8 @@ TypeScript
 ## Reasoning
 Given that this project might get quite large and hopefully have a few contributors TS should allow for better context and intent revealing code. Pure JS might be faster when you are just one developer the extra types should allow for a good compromise. In addition it should make generating API documentation simpler.
 
+I would still like to do at least one example using ClojureScript as I believe it will lead to higher quality, more maintainable code, the downside being far fewer developers know it.
+
 # Testing Library
 
 The considered options were
